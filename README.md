@@ -1,2 +1,14 @@
 # network-packet-class-library
-Network Packet Class Library using System Verilog 00P concepts.
+-
+## EDA Playground Simulation
+  [Click here to view and run the SystemVerilog simulation](https://edaplayground.com/x/gpPv)
+  ## Project Files
+  - `packet_pkg.sv` – Class definitions.
+  - `testbench.sv` – Testbench and simulation.
+  ## Concepts Covered
+  - Inheritance
+  - Polymorphism
+  - Virtual functions
+  - Shallow copy and deep copy
+  - Dynamic arrays and queues
+
